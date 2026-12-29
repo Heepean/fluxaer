@@ -3,5 +3,7 @@
   "sha256": "cdce51aa2dd0a869a5c09b8d52029af0078fda5e398ddbe59df09de1c611c59b",
   "published_at": "2026-12-25T15:08:20.1987415Z",
   "tag": "v160.0.8195.37",
-  "version": "160.0.8195.37"
+  "version": "160.0.8195.37",
+  "installer": "Fluxaer-Setup-160.0.8195.37.exe",
+  "installer_sha256": "3aad401949780ea39bb88f99eb0c2780b23156c744106d52ffdef0c11f3fdb4e"
 }
